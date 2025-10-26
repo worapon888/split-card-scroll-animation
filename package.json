@@ -1,0 +1,33 @@
+{
+  "name": "codegrid-split-card-scroll-animation",
+  "version": "1.0.0",
+  "description": "Split card scroll animation built with Vite, GSAP, and Lenis.",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node -e \"if (process.platform!=='win32'){require('child_process').execSync('chmod +x node_modules/.bin/*',{stdio:'inherit'})}\"",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "vite",
+    "gsap",
+    "lenis",
+    "scroll-animation",
+    "frontend",
+    "animation",
+    "codegrid"
+  ],
+  "author": "Worapon Jintajirakul",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "vite": "^7.1.12"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.11"
+  }
+}
